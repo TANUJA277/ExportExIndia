@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact ExportEx India for premium agricultural export inquiries. Get a quote for fresh potatoes and other products. Serving UAE, GCC, Africa, and global markets.">
+    <meta name="keywords" content="Contact ExportEx India, Export inquiry, Agricultural export quote">
+    <title>Contact Us - ExportEx India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-logo">
+                <img src="assets/images/logo.png" alt="ExportEx India Logo">
+                <span>ExportEx India</span>
+            </a>
+            <div class="navbar-toggle" id="navbarToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="export-info.html">Export Info</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="section section-light">
+        <div class="container text-center">
+            <h1>Contact Us</h1>
+            <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto;">
+                Let's discuss how we can serve your agricultural import needs
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-2" style="gap: var(--spacing-lg);">
+                <!-- Contact Form -->
+                <div>
+                    <h2 class="text-primary mb-2">Send Us a Message</h2>
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name *</label>
+                            <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number *</label>
+                            <input type="tel" id="phone" class="form-input" placeholder="+971 XXX XXXX" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="product" class="form-label">Product of Interest</label>
+                            <select id="product" class="form-select">
+                                <option value="">Select a product</option>
+                                <option value="fresh-potatoes">Fresh Potatoes</option>
+                                <option value="spices">Premium Spices</option>
+                                <option value="pulses">Quality Pulses</option>
+                                <option value="custom">Custom Requirements</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea id="message" class="form-textarea"
+                                placeholder="Tell us about your requirements..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div>
+                    <h2 class="text-primary mb-2">Get in Touch</h2>
+                    <div class="feature-card mb-2">
+                        <h3>📧 Email</h3>
+                        <p>
+                            <strong>General Inquiries:</strong><br>
+                            info@exportexindia.com
+                        </p>
+                        <p>
+                            <strong>Export Inquiries:</strong><br>
+                            exports@exportexindia.com
+                        </p>
+                    </div>
+                    <div class="feature-card mb-2">
+                        <h3>📞 Phone</h3>
+                        <p>
+                            <strong>Main Office:</strong><br>
+                            +91 XXXX XXXXXX
+                        </p>
+                        <p>
+                            <strong>Export Department:</strong><br>
+                            +91 YYYY YYYYYY
+                        </p>
+                        <p style="font-size: 0.9rem; color: #888;">
+                            Business Hours: Monday - Saturday, 9:00 AM - 6:00 PM IST
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>📍 Address</h3>
+                        <p>
+                            <strong>Head Office & Export Facility:</strong><br>
+                            Export Hub, Agricultural Zone<br>
+                            Near Major Port<br>
+                            India - XXXXXX
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section (Placeholder) -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="text-center mb-2">
+                <h2>Our Location</h2>
+            </div>
+            <div
+                style="background: #e0e0e0; height: 400px; border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; color: #666;">
+                <p style="font-size: 1.2rem;">🗺️ Map Integration Here</p>
+            </div>
+            <p class="text-center mt-1" style="color: #888;">
+                Strategically located near major ports for efficient export operations
+            </p>
+        </div>
+    </section>
+
+    <!-- Export Inquiry CTA -->
+    <section class="section">
+        <div class="container">
+            <div class="card"
+                style="background: linear-gradient(135deg, var(--color-primary) 0%, #0d5242 100%); color: white; text-align: center;">
+                <div class="card-body" style="padding: var(--spacing-lg);">
+                    <h2 style="color: white; margin-bottom: var(--spacing-sm);">Export Inquiry</h2>
+                    <p
+                        style="color: rgba(255,255,255,0.95); font-size: 1.1rem; margin-bottom: var(--spacing-md); max-width: 700px; margin-left: auto; margin-right: auto;">
+                        Looking to import premium agricultural products from India? Our export team is ready to
+                        assist you with product specifications, pricing, shipping options, and documentation.
+                    </p>
+                    <div style="display: flex; gap: var(--spacing-sm); justify-content: center; flex-wrap: wrap;">
+                        <a href="mailto:exports@exportexindia.com" class="btn btn-secondary">Email Export Team</a>
+                        <a href="products.html" class="btn btn-outline" style="border-color: white; color: white;">View
+                            Products</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Contact Us -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="text-center mb-3">
+                <h2>Why Partner with Us?</h2>
+            </div>
+            <div class="grid grid-4">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="assets/images/quality.png" alt="Quick Response">
+                    </div>
+                    <h3>Quick Response</h3>
+                    <p>We respond to all inquiries within 24 hours</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="assets/images/certified.png" alt="Expert Guidance">
+                    </div>
+                    <h3>Expert Guidance</h3>
+                    <p>Our team helps you find the right products</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="assets/images/global.png" alt="Custom Solutions">
+                    </div>
+                    <h3>Custom Solutions</h3>
+                    <p>Tailored packaging and shipping options</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="assets/images/quality.png" alt="Transparent Pricing">
+                    </div>
+                    <h3>Transparent Pricing</h3>
+                    <p>Clear, competitive quotes with no hidden costs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">ExportEx India</div>
+                    <p>Premium Quality Agricultural Exports from India to Global Markets</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="products.html">Products</a>
+                    <a href="export-info.html">Export Info</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Our Products</h3>
+                    <a href="products.html">Fresh Potatoes</a>
+                    <a href="products.html">Premium Spices</a>
+                    <a href="products.html">Quality Pulses</a>
+                    <a href="contact.html">Custom Orders</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>📧 info@exportexindia.com</p>
+                    <p>📞 +91 XXXX XXXXXX</p>
+                    <p>📍 Export Hub, India</p>
+                    <p>🌐 www.exportexindia.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ExportEx India. All Rights Reserved. | APEDA Certified Exporter</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

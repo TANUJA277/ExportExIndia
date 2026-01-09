@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Export quality fresh potatoes and agricultural products from India. Premium table-grade potatoes available in 10kg and 25kg packs.">
+    <meta name="keywords"
+        content="Fresh potatoes India, Export quality potatoes, Agricultural products, Indian produce">
+    <meta property="og:title" content="Premium Agricultural Products - ExportEx India">
+    <title>Products - ExportEx India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-logo">
+                <img src="assets/images/logo.png" alt="ExportEx India Logo">
+                <span>ExportEx India</span>
+            </a>
+            <div class="navbar-toggle" id="navbarToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="export-info.html">Export Info</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="section section-light">
+        <div class="container text-center">
+            <h1>Our Products</h1>
+            <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto;">
+                Premium quality agricultural exports meeting international standards
+            </p>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-3">
+                <!-- Product 1: Fresh Potatoes -->
+                <div class="card">
+                    <img src="assets/images/potatoes.png" alt="Fresh Potatoes" class="card-img">
+                    <div class="card-body">
+                        <h3 class="card-title">Fresh Potatoes</h3>
+                        <p class="card-text">
+                            <strong>Grade:</strong> Table Grade A<br>
+                            Premium quality fresh potatoes sourced from certified farms across India.
+                        </p>
+                        <button class="btn btn-primary mt-1" onclick="openProductModal('potato')">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Product 2: Premium Spices -->
+                <div class="card">
+                    <img src="assets/images/hero-field.png" alt="Premium Spices" class="card-img">
+                    <div class="card-body">
+                        <h3 class="card-title">Premium Spices</h3>
+                        <p class="card-text">
+                            <strong>Grade:</strong> Export Quality<br>
+                            Authentic Indian spices - Coming soon to our export catalog.
+                        </p>
+                        <a href="contact.html" class="btn btn-outline mt-1">Get Notified</a>
+                    </div>
+                </div>
+
+                <!-- Product 3: Quality Pulses -->
+                <div class="card">
+                    <img src="assets/images/logistics.png" alt="Quality Pulses" class="card-img">
+                    <div class="card-body">
+                        <h3 class="card-title">Quality Pulses</h3>
+                        <p class="card-text">
+                            <strong>Grade:</strong> Premium Export<br>
+                            High-quality pulses and legumes - Expanding our range soon.
+                        </p>
+                        <a href="contact.html" class="btn btn-outline mt-1">Get Notified</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Our Products -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="text-center mb-3">
+                <h2>Why Choose Our Products</h2>
+            </div>
+            <div class="grid grid-4">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="assets/images/quality.png" alt="Quality Control">
+                    </div>
+                    <h3>Rigorous Quality Control</h3>
+                    <p>Multi-stage quality checks ensure only the best products are exported</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="assets/images/certified.png" alt="Certified">
+                    </div>
+                    <h3>Certified & Compliant</h3>
+                    <p>All products meet international food safety and quality standards</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="assets/images/global.png" alt="Fresh">
+                    </div>
+                    <h3>Farm Fresh</h3>
+                    <p>Direct sourcing from farms ensures maximum freshness and quality</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="assets/images/quality.png" alt="Packaging">
+                    </div>
+                    <h3>Expert Packaging</h3>
+                    <p>Modern packaging techniques to maintain quality during transit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section">
+        <div class="container text-center">
+            <h2>Ready to Order?</h2>
+            <p class="mb-2" style="font-size: 1.15rem; max-width: 600px; margin: 0 auto var(--spacing-md);">
+                Contact us today to discuss your requirements and get a customized quote.
+            </p>
+            <a href="contact.html" class="btn btn-primary">Request Quote</a>
+        </div>
+    </section>
+
+    <!-- Product Detail Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProductModal()">&times;</button>
+            <div id="modalBody" style="padding: var(--spacing-lg);">
+                <!-- Content will be inserted dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">ExportEx India</div>
+                    <p>Premium Quality Agricultural Exports from India to Global Markets</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="products.html">Products</a>
+                    <a href="export-info.html">Export Info</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Our Products</h3>
+                    <a href="products.html">Fresh Potatoes</a>
+                    <a href="products.html">Premium Spices</a>
+                    <a href="products.html">Quality Pulses</a>
+                    <a href="contact.html">Custom Orders</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>📧 info@exportexindia.com</p>
+                    <p>📞 +91 XXXX XXXXXX</p>
+                    <p>📍 Export Hub, India</p>
+                    <p>🌐 www.exportexindia.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ExportEx India. All Rights Reserved. | APEDA Certified Exporter</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
