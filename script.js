@@ -197,7 +197,7 @@ document.addEventListener('keydown', (e) => {
 
 function handleFormSubmit(event) {
     event.preventDefault();
-    
+
     // Get form values
     const name = document.getElementById('name').value;
     const email = document.getElementById('email').value;
@@ -221,10 +221,10 @@ function handleFormSubmit(event) {
     // In a real application, this would send data to a server
     // For now, we'll just show a success message
     alert(`Thank you, ${name}! Your message has been received. We'll get back to you within 24 hours.`);
-    
+
     // Reset form
     document.getElementById('contactForm').reset();
-    
+
     return false;
 }
 
